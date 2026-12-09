@@ -1,20 +1,20 @@
 {
-  "name": "docstr_coverage",
-  "package": "docstr-coverage",
-  "version": "1.0.0",
-  "title": "مكتبة docstr_coverage — مكتبة docstr_coverage للغة APL للغة APL",
-  "description": "مكتبة docstr_coverage للغة APL. كلمات عربية للغة APL تلف حزمة docstr_coverage.",
-  "entry": "docstr_coverage_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "docstr-coverage"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "docstr_coverage"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-docstr_coverage"
+ "name": "docstr_coverage",
+ "package": "docstr-coverage",
+ "version": "1.0.0",
+ "title": "مكتبة docstr_coverage للغة APL",
+ "description": "مكتبة docstr_coverage للغة APL. كلمات عربية للغة APL تلف حزمة docstr_coverage.",
+ "entry": "docstr_coverage_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "docstr-coverage"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "docstr_coverage"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-docstr_coverage"
 }
